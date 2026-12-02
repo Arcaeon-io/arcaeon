@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """The MCP server's front door under hostile stdin (2026-09-02, K19).
 
 `python -m arcaeon.record.ledger.mcp_server` reads newline-delimited JSON-RPC off

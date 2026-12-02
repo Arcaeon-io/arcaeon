@@ -9,7 +9,8 @@ name = "arcaeon-receipt"
 version = "0.2.2"
 description = "Compatibility shim: arcaeon-receipt is now part of arcaeon (arcaeon.record.receipt). Installs arcaeon; no removal date yet (set from download counts)."
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice"
+license-files = ["LICENSE"]
 authors = [{ name = "Arcaeon" }]
 dependencies = ["arcaeon>=0.9,<1"]
 

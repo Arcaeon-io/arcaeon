@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Tests for the observation half — framing, pairing, digests, degradation.
 
 These are the unit-level tests. `test_proxy.py` covers the process-level behavior

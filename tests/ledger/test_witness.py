@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Tests for arcaeon_ledger.witness — the outside check that closes truncation.
 
 The load-bearing test is the one the chain ALONE cannot pass: a truncated log

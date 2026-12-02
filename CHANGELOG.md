@@ -6,7 +6,7 @@ that adds a JSON field or a verb.
 
 ## Unreleased
 
-- **License (branch claude/festive-newton-kx7emi).** From the next version, the arcaeon package and the Claude plugin are under the Arcaeon Software License and Intellectual Property Notice, effective 17 November 2026 (LICENSE, the same text as arcaeon.io/license; pyproject's `license` is `LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice` with `license-files = ["LICENSE"]`), not MIT. Copies of 0.11.1 and every earlier version, released under the MIT license, keep the MIT license.
+- **License (branch claude/festive-newton-kx7emi).** From the next version, the arcaeon package and the Claude plugin are under the Arcaeon Software License and Intellectual Property Notice, effective 1 December 2026 (LICENSE; pyproject's `license` is `LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice` with `license-files = ["LICENSE"]`), not MIT. This version of the license also names the Arcaeon witness code. The thirteen old package names under `shims/` carry the same license from their next release, and the project's own test, tool and client files name it in their headers. Copies of 0.11.1 and every earlier version, and every copy of an old package name already released, were released under the MIT license and keep it. The folders under `tests/` that hold the old packages' own license and metadata files are left as they were, as the record of those releases.
 
 ## 0.11.1
 

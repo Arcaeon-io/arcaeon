@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Concurrency sanity for arcaeon_meter — two real OS processes hammer the
 same meter. Two claims under test:
 

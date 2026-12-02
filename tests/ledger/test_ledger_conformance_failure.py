@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Failure-conformance suite: does each verifier FAIL when handed a bad record?
 
 Why this file exists. A peer study of the Sigstore ecosystem

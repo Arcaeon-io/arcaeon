@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_once: compatibility shim. This code now lives in `arcaeon.record.once`.
 
 `pip install arcaeon-once` installs `arcaeon` and this one forwarding module, nothing

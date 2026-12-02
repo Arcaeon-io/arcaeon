@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """test_receipt_diff_hook.py -- tests for hooks/receipt_diff.py.
 
 Every test runs against a REAL git repo built in tmp_path (git init, real

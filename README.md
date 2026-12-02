@@ -348,7 +348,7 @@ command for each name, and which exit codes changed.
 ## License
 
 The Arcaeon Software License and Intellectual Property Notice, effective
-17 November 2026. See [LICENSE](LICENSE), the same text as
+1 December 2026. See [LICENSE](LICENSE). It is also published at
 [arcaeon.io/license](https://arcaeon.io/license). Anyone may read the code,
 use it for their own records on machines they control, and use the open record
 formats and the checker to check any record or receipt. Using it in a product

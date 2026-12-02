@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """The pin file is chained. Prove an edited pin is detectable, and prove the boundary.
 
 WHY THIS EXISTS. Through 0.5.8 `WitnessStore`'s docstring claimed its record was

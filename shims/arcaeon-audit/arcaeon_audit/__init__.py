@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_audit: compatibility shim. This code now lives in `arcaeon.prove.audit`.
 
 `pip install arcaeon-audit` installs `arcaeon` and this one forwarding module, nothing

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_all: a marker. `pip install arcaeon-all` now installs `arcaeon[all]`.
 
 The ten components it used to pin are one package now, `arcaeon`, with every

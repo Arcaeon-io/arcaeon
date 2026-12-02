@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Hypothesis-driven property tests for arcaeon_meter.
 
 Distinct in MECHANISM from `test_property_meter.py` (a hand-rolled seeded

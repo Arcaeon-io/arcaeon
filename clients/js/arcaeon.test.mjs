@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 // node --test clients/js/arcaeon.test.mjs
 // Spawns `python -m arcaeon serve --port 0` on loopback, reads the printed
 // url, and checks a fixture ledger through the JS client. No other network.

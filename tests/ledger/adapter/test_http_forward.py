@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """The HTTP forward mode (completeness slice 3): an agent that talks to an HTTP
 MCP server keeps an agent-side tape without a stdio pipe to sit in.
 

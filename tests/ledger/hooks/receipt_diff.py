@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """hooks/receipt_diff.py -- pre-commit hook: mint a receipt over the staged diff.
 
 TRADE-OFF, STATED UP FRONT (read this before changing the exit-code logic):

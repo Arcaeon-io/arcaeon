@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """reconcile never raises: three inputs that made it raise, the nesting bound,
 and a fuzz over byte and Unicode mutations of an honest tape pair.
 

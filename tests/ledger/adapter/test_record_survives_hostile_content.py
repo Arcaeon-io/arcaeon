@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """A call must appear in the seam log even when its content is hostile.
 
 These pin two fixes found by adversarial review rather than by the suite, both of

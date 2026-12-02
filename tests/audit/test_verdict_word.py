@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """integrity.json's `verdict` is the one Arcaeon word; `finding` is the detail.
 
 0.9.0 moved arcaeon-audit's ten-value string (PASS, VERIFIED_MODULO_TRUNCATION,

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Regression tests for the 0.5.3 integrity audit.
 
 Each test here was written FAILING against 0.5.2 and names the exact hole it

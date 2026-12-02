@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """The tape: agent side and tool side must write the SAME digests for the same
 call, and DIFFERENT digests when the call is changed between them.
 

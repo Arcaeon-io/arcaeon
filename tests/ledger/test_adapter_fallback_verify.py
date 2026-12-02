@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """The vendored adapter's FALLBACK verifier must not green an empty seam log.
 
 Found 2026-08-30 by the denominator enumeration (adapter rows #1/#2), scoped

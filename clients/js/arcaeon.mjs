@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 // arcaeon.mjs: a zero-dependency JavaScript client for `arcaeon serve` (K017).
 //
 //   import { Client } from "./arcaeon.mjs";

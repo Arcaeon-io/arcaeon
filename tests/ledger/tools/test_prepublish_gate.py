@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """tools/prepublish_gate.py: the portable release gate.
 
 Every repo here is a fake built under tmp_path: a pyproject.toml, a package

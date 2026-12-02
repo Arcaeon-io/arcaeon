@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Property-based / fuzzing hardening for arcaeon_ledger.
 
 Hand-written regression tests check the cases we already thought of. This file

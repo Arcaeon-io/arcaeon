@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Declared chain breaks (0.6.0).
 
 A ledger written out of band is broken forever, and that is correct. These tests
