@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Failure-first tests for pinning a tape's head at the witness (completeness slice 2).
 
 A tape is pinned like any ledger: the witness's existing body

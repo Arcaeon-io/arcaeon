@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Tests for arcaeon_ledger.bundle — the one-command auditor evidence bundle.
 
 Covers: bundle creation (dir and zip), byte-identical ledger copy, manifest

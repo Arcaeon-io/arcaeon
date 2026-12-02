@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """qa-fixes 2026-09-24: the black-box tester's hostile inputs, reproduced.
 
 Each test builds the tester's exact input (qa_wheel/hostile/make.py) and runs

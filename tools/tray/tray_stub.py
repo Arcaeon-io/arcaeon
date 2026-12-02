@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Tray stub (K110): the one thing a future tray icon does, and nothing else.
 
     py tools/tray/tray_stub.py --dry-run       print the command it would run, run nothing

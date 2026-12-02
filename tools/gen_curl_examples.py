@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Generate clients/curl/EXAMPLES.md from the OpenAPI document (KH1).
 
     py tools/gen_curl_examples.py            write clients/curl/EXAMPLES.md

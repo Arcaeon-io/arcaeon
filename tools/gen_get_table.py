@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Generate the `connect` table on the site's get page from the client catalog (K123).
 
     py tools/gen_get_table.py                       print the block

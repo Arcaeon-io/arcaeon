@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Process-level tests: the proxy against a real child over real pipes.
 
 The load-bearing one is `test_passthrough_fidelity_*`. Everything else in this

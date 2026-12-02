@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_ledger: compatibility shim. This code now lives in `arcaeon.record.ledger`.
 
 `pip install arcaeon-ledger` installs `arcaeon` and this one forwarding module, nothing

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """The credential redactor's corpus. Both directions, because both directions failed.
 
 WHY THIS FILE EXISTS AS ITS OWN FILE. `_redact_argv` shipped with eleven tests in

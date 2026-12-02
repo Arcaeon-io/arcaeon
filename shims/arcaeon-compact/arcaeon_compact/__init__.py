@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_compact: compatibility shim. This code now lives in `arcaeon.prove.compact`.
 
 `pip install arcaeon-compact` installs `arcaeon` and this one forwarding module, nothing

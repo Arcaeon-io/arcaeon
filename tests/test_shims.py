@@ -128,7 +128,10 @@ def test_a_shim_ships_only_its_compat_module(name):
                    for part in p.relative_to(SHIMS / name).parts)
     files = sorted(p.relative_to(SHIMS / name).as_posix() for p in (SHIMS / name).rglob("*")
                    if p.is_file() and not built(p))
-    assert files == [f"{old}/__init__.py", "pyproject.toml"]
+    assert files == ["LICENSE", f"{old}/__init__.py", "pyproject.toml"]
+    # the license file is the root one, byte for byte, and the metadata names it
+    assert (SHIMS / name / "LICENSE").read_bytes() == (SHIMS.parent / "LICENSE").read_bytes()
+    assert _pyproject(name)["project"]["license-files"] == ["LICENSE"]
     assert _pyproject(name)["tool"]["setuptools"]["packages"] == [old]
 
 

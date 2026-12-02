@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_meter: compatibility shim. This code now lives in `arcaeon.save.meter`.
 
 `pip install arcaeon-meter` installs `arcaeon` and this one forwarding module, nothing

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """arcaeon_dedup: compatibility shim. This code now lives in `arcaeon.save.dedup`.
 
 `pip install arcaeon-dedup` installs `arcaeon` and this one forwarding module, nothing

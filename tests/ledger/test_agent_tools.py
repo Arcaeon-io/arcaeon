@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Agent-facing MCP tools (0.7.0): prove_my_conduct / verify_peer_ledger / declare_break.
 
 The three existing tools are ledger-operator tools — append a row, verify a file.

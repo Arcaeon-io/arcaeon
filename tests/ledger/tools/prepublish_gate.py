@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """prepublish_gate.py: the portable pre-publish dist-integrity gate.
 
 Vendored 2026-09-05 as the subset of the private monorepo's private prepublish_gate.py that

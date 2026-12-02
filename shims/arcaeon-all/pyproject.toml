@@ -9,7 +9,8 @@ name = "arcaeon-all"
 version = "0.2.4"
 description = "Compatibility shim: arcaeon-all is now part of arcaeon (arcaeon[all]). Installs arcaeon; no removal date yet (set from download counts)."
 requires-python = ">=3.10"
-license = "MIT"
+license = "LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice"
+license-files = ["LICENSE"]
 authors = [{ name = "Arcaeon" }]
 dependencies = ["arcaeon[all]>=0.9,<1"]
 

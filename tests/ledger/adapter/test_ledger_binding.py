@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Tests for the ledger binding, including the claim that degradation is honest.
 
 `_ledger.py` says: if `arcaeon-ledger` is not installed, we still write rows, in

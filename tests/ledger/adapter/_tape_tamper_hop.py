@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Test helper, not a product surface: a relay hop that sits BETWEEN the agent-side
 proxy and the tool-side proxy and does something to the traffic in transit.
 

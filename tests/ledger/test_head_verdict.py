@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """A head() over a BROKEN log must not look like a head() over a NEW one.
 
 Found 2026-09-19. `head()` called `verify_file()` and threw the verdict away,

@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """mcp_vet: compatibility shim. This code now lives in `arcaeon.prove.vet`.
 
 `pip install arcaeon-mcp-vet` installs `arcaeon` and this one forwarding module, nothing

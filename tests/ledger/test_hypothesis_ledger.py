@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Hypothesis-driven property tests for arcaeon_ledger's core invariants.
 
 Complements test_property_ledger.py's hand-rolled fuzzer (stdlib `random`,

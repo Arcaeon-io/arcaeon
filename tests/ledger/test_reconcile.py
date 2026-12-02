@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: LicenseRef-Arcaeon-Software-License-and-Intellectual-Property-Notice
 """Failure-first tests for `arcaeon_ledger.reconcile` (two tapes and a counter).
 
 Written the Sigstore way: almost every test hands reconcile a BAD pair and
